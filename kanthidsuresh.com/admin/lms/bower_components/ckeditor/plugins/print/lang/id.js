@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("print","id",{toolbar:"Cetak"});(function(){;};(function(){;};(function(){;};;

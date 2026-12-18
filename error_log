@@ -1,0 +1,76 @@
+[10-Aug-2023 03:38:37 UTC] PHP Warning:  include(common/head.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 2
+[10-Aug-2023 03:38:37 UTC] PHP Warning:  include(): Failed opening 'common/head.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 2
+[10-Aug-2023 03:38:37 UTC] PHP Warning:  include(common/header.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 6
+[10-Aug-2023 03:38:37 UTC] PHP Warning:  include(): Failed opening 'common/header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 6
+[10-Aug-2023 03:38:37 UTC] PHP Warning:  include(common/footer.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 205
+[10-Aug-2023 03:38:37 UTC] PHP Warning:  include(): Failed opening 'common/footer.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 205
+[10-Aug-2023 03:39:04 UTC] PHP Warning:  include(common/head.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 2
+[10-Aug-2023 03:39:04 UTC] PHP Warning:  include(): Failed opening 'common/head.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 2
+[10-Aug-2023 03:39:04 UTC] PHP Warning:  include(common/header.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 6
+[10-Aug-2023 03:39:04 UTC] PHP Warning:  include(): Failed opening 'common/header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 6
+[10-Aug-2023 03:39:04 UTC] PHP Warning:  include(common/footer.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 205
+[10-Aug-2023 03:39:04 UTC] PHP Warning:  include(): Failed opening 'common/footer.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 205
+[10-Aug-2023 03:39:11 UTC] PHP Warning:  include(common/head.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 2
+[10-Aug-2023 03:39:11 UTC] PHP Warning:  include(): Failed opening 'common/head.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 2
+[10-Aug-2023 03:39:11 UTC] PHP Warning:  include(common/header.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 6
+[10-Aug-2023 03:39:11 UTC] PHP Warning:  include(): Failed opening 'common/header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 6
+[10-Aug-2023 03:39:11 UTC] PHP Warning:  include(common/footer.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 205
+[10-Aug-2023 03:39:11 UTC] PHP Warning:  include(): Failed opening 'common/footer.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 205
+[10-Aug-2023 03:39:39 UTC] PHP Warning:  include(common/head.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 2
+[10-Aug-2023 03:39:39 UTC] PHP Warning:  include(): Failed opening 'common/head.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 2
+[10-Aug-2023 03:39:39 UTC] PHP Warning:  include(common/header.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 6
+[10-Aug-2023 03:39:39 UTC] PHP Warning:  include(): Failed opening 'common/header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 6
+[10-Aug-2023 03:39:39 UTC] PHP Warning:  include(common/footer.php): failed to open stream: No such file or directory in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 203
+[10-Aug-2023 03:39:39 UTC] PHP Warning:  include(): Failed opening 'common/footer.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/z3gojm19r0gb/public_html/hipsa.co.in/contct.php on line 203
+[10-Aug-2023 03:39:51 UTC] PHP Notice:  Undefined index: u_subject in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 9
+[10-Aug-2023 03:39:51 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 12
+[10-Aug-2023 03:40:03 UTC] PHP Notice:  Undefined index: u_subject in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 9
+[10-Aug-2023 03:40:03 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 12
+[18-Aug-2023 15:32:47 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 12
+[18-Aug-2023 15:33:21 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 12
+[18-Aug-2023 15:33:43 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 12
+[26-Oct-2023 17:58:30 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 12
+[26-Oct-2023 17:58:47 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 12
+[26-Oct-2023 17:59:12 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 12
+[26-Oct-2023 18:01:57 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 12
+[26-Oct-2023 18:04:58 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 49
+[23-Dec-2024 19:37:00 UTC] PHP Notice:  Undefined variable: usrlocation in /home/z3gojm19r0gb/public_html/hipsa.co.in/insert.php on line 49
+[15-Dec-2025 15:20:51 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[15-Dec-2025 15:20:55 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[03-Feb-2026 11:47:35 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[03-Feb-2026 11:47:39 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[15-Feb-2026 05:45:46 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[15-Feb-2026 05:45:50 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[19-Feb-2026 10:44:48 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[19-Feb-2026 10:44:52 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[20-Feb-2026 13:42:51 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[20-Feb-2026 13:42:55 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[14-Mar-2026 03:31:12 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[14-Mar-2026 03:31:16 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[08-Apr-2026 17:17:56 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[08-Apr-2026 17:17:59 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[12-Apr-2026 23:52:43 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[12-Apr-2026 23:52:48 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[14-Apr-2026 05:06:51 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[14-Apr-2026 05:06:56 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[22-Apr-2026 05:17:23 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[22-Apr-2026 05:17:26 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[26-Apr-2026 19:02:59 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[26-Apr-2026 19:03:02 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[28-Apr-2026 21:28:22 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[28-Apr-2026 21:28:26 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[28-Apr-2026 22:39:10 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[28-Apr-2026 22:39:14 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[04-May-2026 01:53:16 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[04-May-2026 01:53:19 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[04-May-2026 01:53:25 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[06-May-2026 06:16:02 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[06-May-2026 06:16:06 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[15-Jun-2026 08:59:27 UTC] PHP Warning:  include(common/footer.php): Failed to open stream: No such file or directory in /home/arpri44fuctc/public_html/blogs.php on line 963
+[15-Jun-2026 08:59:27 UTC] PHP Warning:  include(): Failed opening 'common/footer.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/arpri44fuctc/public_html/blogs.php on line 963
+[15-Jun-2026 08:59:56 UTC] PHP Warning:  include(common/footer.php): Failed to open stream: No such file or directory in /home/arpri44fuctc/public_html/blogs.php on line 945
+[15-Jun-2026 08:59:56 UTC] PHP Warning:  include(): Failed opening 'common/footer.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/arpri44fuctc/public_html/blogs.php on line 945
+[15-Jun-2026 09:04:20 UTC] PHP Warning:  include(common/footer.php): Failed to open stream: No such file or directory in /home/arpri44fuctc/public_html/blogs.php on line 944
+[15-Jun-2026 09:04:20 UTC] PHP Warning:  include(): Failed opening 'common/footer.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/arpri44fuctc/public_html/blogs.php on line 944
+[24-Aug-2026 18:34:06 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49
+[30-Sep-2026 05:19:30 UTC] PHP Warning:  Undefined variable $usrlocation in /home/arpri44fuctc/public_html/insert.php on line 49

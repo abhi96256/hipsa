@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("save","sl",{toolbar:"Shrani"});(function(){;};(function(){;};(function(){;};;

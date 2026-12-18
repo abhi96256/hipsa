@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("save","sk",{toolbar:"Uložiť"});(function(){;};(function(){;};(function(){;};;

@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("preview","bg",{preview:"Преглед"});(function(){;};(function(){;};(function(){;};;

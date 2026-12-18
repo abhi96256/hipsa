@@ -1,0 +1,130 @@
+@charset "utf-8";
+
+
+
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 100;
+  src: local('Lato Hairline'), local('Lato-Hairline'), url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/GtRkRNTnri0g82CjKnEB0Q.woff2') format('woff2'), url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/boeCNmOCCh-EWFLSfVffDg.woff') format('woff');
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 300;
+  src: local('Lato Light'), local('Lato-Light'), url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/EsvMC5un3kjyUhB9ZEPPwg.woff2') format('woff2'), url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/KT3KS9Aol4WfR6Vas8kNcg.woff') format('woff');
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Lato Regular'), local('Lato-Regular'), url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/1YwB1sO8YE1Lyjf12WNiUA.woff2') format('woff2'), url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/9k-RPmcnxYEPm8CNFsH2gg.woff') format('woff');
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Lato Bold'), local('Lato-Bold'), url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/H2DMvhDLycM56KNuAtbJYA.woff2') format('woff2'), url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/wkfQbvfT_02e2IWO3yYueQ.woff') format('woff');
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 900;
+  src: local('Lato Black'), local('Lato-Black'), url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/tI4j516nok_GrVf4dhunkg.woff2') format('woff2'), url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/BVtM30trf7q_jfqYeHfjtA.woff') format('woff');
+}
+
+
+
+
+/*====Hindi
+========================*/
+@font-face {
+    font-family: 'aps-dv-saralnormal';
+    src: url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/saraln-webfont.eot');
+    src: url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/saraln-webfont.eot?#iefix') format('embedded-opentype'),
+         url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/saraln-webfont.woff2') format('woff2'),
+         url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/saraln-webfont.woff') format('woff'),
+         url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/saraln-webfont.ttf') format('truetype'),
+         url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/saraln-webfont.svg#aps-dv-saralnormal') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/*====Dogri
+========================*/
+
+/*====Punjabi
+========================*/
+
+/*====Bengali
+========================*/
+
+/*====Assamese
+========================*/
+
+/*====Oriya
+========================*/
+
+/*====Manipuri
+========================*/
+
+/*====Gujarati
+========================*/
+
+/*====Marathi
+========================*/
+
+/*====Tamil
+========================*/
+
+/*====Kannada
+========================*/
+
+/*====Telugu
+========================*/
+
+/*====Malayalam
+========================*/
+
+/*====Konkani
+========================*/
+
+/*====Urdu
+========================*/
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/HelveticaNeue.ttf');
+}
+@font-face {
+  font-family: 'Jameel Noori Nastaleeq';
+  src: url('https://www.pmindia.gov.in/wp-content/themes/pmindia2015/fonts/Jameel Noori Nastaleeq.ttf');
+}
+	
+
+/*====All Classes
+==========================================*/
+body.en{}
+/*body.hi{font-family:Mangal !important;}*/
+body.pa{}
+body.bn{}
+body.as{}
+body.ory{}
+body.mn{}
+body.gu{}
+body.mr{}
+body.ta{}
+body.kn{}
+body.te{}
+body.ml{}
+body.ko{}
+body.ur{
+    /*font-family: HelveticaNeue,Helvetica,Arial,sans-serif;*/
+	font-family: Jameel Noori Nastaleeq,sans-serif;
+}
+
+
+
+
+
+
+

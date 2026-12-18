@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("newpage","nl",{toolbar:"Nieuwe pagina"});(function(){;};(function(){;};(function(){;};;

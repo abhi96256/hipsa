@@ -1,0 +1,6 @@
+
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^gi\-pkl\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.gi\-pkl\.com$
+RewriteRule ^/?$ "https\:\/\/www\.gpkl\.in\/" [R=301,L]
+

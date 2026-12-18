@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("save","hr",{toolbar:"Snimi"});(function(){;};(function(){;};(function(){;};;

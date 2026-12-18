@@ -1,0 +1,13 @@
+
+RewriteOptions inherit
+DirectoryIndex index.php index.html index.htm
+RewriteEngine On 
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+RewriteCond %{HTTP_HOST} ^.*$
+RewriteRule ^https://www.kanthidsuresh.com/bio/$ "https://www.kanthidsuresh.com/bio" [R=301,L]
+# RewriteRule ^https://www.kanthidsuresh.com/bio/#:~:text=Kanthi%20D%20Suresh%20is%20editor,first%20live%20digital%20sports%20channel.$ "https://www.kanthidsuresh.com/bio" [R=301,L]
+ErrorDocument 404 /404.php
+RewriteCond %{HTTP_HOST} ^kanthidsuresh\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.kanthidsuresh\.com$
+RewriteRule ^/?$ "https\:\/\/www\.kanthidsuresh\.com\/bio" [R=301,L]
+

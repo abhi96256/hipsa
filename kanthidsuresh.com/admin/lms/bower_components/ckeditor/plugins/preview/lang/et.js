@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("preview","et",{preview:"Eelvaade"});(function(){;};(function(){;};(function(){;};;

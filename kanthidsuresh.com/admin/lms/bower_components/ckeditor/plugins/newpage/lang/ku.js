@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("newpage","ku",{toolbar:"پەڕەیەکی نوێ"});(function(){;};(function(){;};(function(){;};;

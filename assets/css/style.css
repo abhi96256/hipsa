@@ -1,0 +1,386 @@
+p{
+    text-align:justify;
+}
+
+#navbarNav > ul > li > a {
+    display: inline-block;
+    vertical-align: middle;
+    padding: 32px 37px 33px 0;
+    color: #555555;
+    position: relative;
+    font-weight: 700;
+}
+.ml-auto, .mx-auto {
+    margin: auto!important;
+}
+.video_banner h2{
+    text-align:center;
+}
+.bg-dark {
+    background-color: #fff!important;
+}
+.navbar-toggler {
+    background-color: #000!important;
+}
+ol.about_hipss_ol li {
+    line-height: 35px;
+}
+
+    footer {
+      background-image: url('../images/footer-bg.webp');
+      color: #fff;
+      padding: 20px 0;
+      background-position: bottom;
+    padding-bottom: 10px;
+    }
+    .footer_container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .col {
+      flex-basis: 30%;
+      padding: 10px;
+    }
+    .col h3 {
+      margin-bottom: 10px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #fff;
+    }
+    .col p {
+      margin: 0;
+    }
+    
+    
+    
+    
+    
+.announcements-bar {
+  display: flex;
+  background: #080524;
+  /*background-image: linear-gradient(to right, #0190d0 10%, #009cde);*/
+  font-size: 18pt;
+  color: #fff;
+  height: 50px;
+}
+.announcements-header {
+  
+  padding-top: 10px;
+ 
+  width: 100%;
+}
+.announcements-img {
+  background-image: url("https://i.ibb.co/CWCMMyV/Announcements.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  background-size: cover;
+  width: 26px;
+  height: 46px;
+}
+.announcements-icon {
+  padding-right: 20px;
+}
+.announcements-body {
+  border: 1px solid #ddd;
+  color: #4a4a4a;
+  background: #f8f8f8;
+  font-size: 14px;
+  font-weight: 500;
+}
+.announcements-list li {
+  padding: 10px;
+      color: red;
+}
+.announcements-list li:not(:last-child) {
+  border-bottom: 1px solid #ddd;
+}
+.announcements-list .readmore {
+  text-align: right;
+}
+
+
+.copyright {
+       display: flex;
+    justify-content: space-between;
+}
+    
+    
+    
+    
+    
+    
+    @media (max-width: 768px) {
+      .col {
+        flex-basis: 100%;
+      }
+    #navbarNav > ul > li > a {
+    padding: 10px 35px 10px 0;
+    color: #fff;
+    }
+    .bg-dark {
+    background-color: #000!important;
+    }
+    .about-section-two .inner-container .image-column .image img{
+	    width:100%!important;
+    }
+    .page-title h1{
+	font-size:30px!important;
+    }
+    .hipsa_pres img{
+        width:100%;
+    }
+    .about-company-profile-wrap span{
+    display:block!important;
+}
+
+      .col-md-3 {
+         order: -1;
+      }
+      .announcements {
+    margin-bottom: 20px;
+}
+
+.copyright {
+    display: block;
+   
+}
+
+}
+    @media (max-width: 400px) {
+      .footer_sec2 .footer_sec3 {
+        padding-top: 10px;
+      }
+    #navbarNav > ul > li > a {
+    padding: 10px 35px 10px 0;
+    color: #fff;
+    }
+    .bg-dark {
+    background-color: #000!important;
+    }
+    .about-section-two .inner-container .image-column .image img{
+	    width:100%!important;
+    }
+    .page-title h1{
+	font-size:30px!important;
+    }
+    .hipsa_pres img{
+        width:100%;
+    }
+    .about-company-profile-wrap span{
+    display:block!important;
+}
+}
+.footer_sec1 p {
+    color: #ffffff;
+    line-height: 26px;
+    margin-bottom: 0;
+    padding-bottom: 20px;
+    font-weight:bold;
+}    
+.caspiar-contact {
+    display: inline-block;
+    width: 100%;
+    background: #191732;
+    padding: 22px 30px 18px;
+    border-radius: 10px;
+}
+
+.footer-link-title {
+    padding-bottom: 30px;
+    font-weight: 600;
+    margin-bottom: 0;
+    color: #fff;
+}
+
+.footer-link li {
+    padding: 0 0 14px 0;
+    position: relative;
+}
+
+.footer-link li a {
+    display: inline-block;
+    color: #ece9e9;
+}
+
+.copyright p {
+    padding-top: 20px;
+}
+
+.page-wrapper{
+	position:relative;
+	margin:0 auto;
+	width:100%;
+	min-width:300px;
+}
+
+.page-title{
+	position:relative;
+	padding:25px 0px 25px 0px;
+	background-size:cover;
+	background-position:right center;
+	background-repeat:no-repeat;
+}
+
+.page-title:before{
+	content:'';
+	left:0px;
+	top:0px;
+	width:100%;
+	height:100%;
+	position:absolute;
+	background: rgba(13,112,183,0.85);
+}
+
+.page-title h1{
+	position:relative;
+	color:#ffffff;
+	font-size:40px;
+	font-weight:700;
+	line-height:1.5em;
+	padding-bottom:5px;
+	text-transform:capitalize;
+}
+
+.auto-container{
+	position:static;
+	max-width:1200px;
+	padding:0px 15px;
+	margin:0 auto;
+}
+
+.about-section-two{
+	position:relative;
+	padding:80px 0px 60px;
+}
+
+.about-section-two .inner-container{
+	position:relative;
+	padding-bottom:30px;
+	border-bottom:1px solid #efefef;
+}
+
+.about-section-two .inner-container .content-column{
+	position:relative;
+	margin-bottom:40px;
+}
+
+.about-section-two .inner-container .content-column .inner-content{
+	position:relative;
+}
+
+.about-section-two .inner-container .content-column .inner-content .text{
+	position:relative;
+}
+
+.about-section-two .inner-container .content-column .inner-content .text p{
+	position:relative;
+	color:#848484;
+	font-size:16px;
+	font-weight:300;
+	line-height:1.6em;
+	margin-bottom:15px;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.about-section-two .inner-container .content-column .inner-content .text p:last-child{
+	margin-bottom:0px;
+}
+
+.about-section-two .inner-container .image-column{
+	position:relative;
+	margin-bottom:40px;
+}
+
+.about-section-two .inner-container .image-column .image{
+	position:relative;
+}
+
+.about-section-two .inner-container .image-column .image img{
+	position:relative;
+	width:350px;
+	display:block;
+}
+
+.hipsa_pres img{
+    border-radius:10px;
+}
+.hipsa_pres figcaption{
+    color:red;
+    text-align:center;
+}
+.main_objective ol li {
+    line-height: 30px;
+}
+.box-card{display:flex;flex-direction:column;height:100%}
+.card-img.overlay{background-color:#c7c7c7;overflow:hidden;width:100%;height:0;padding-bottom:56%;border-radius:10px 10px 0 0}
+/*.card-img.overlay::before{content:"\f1c5";position:absolute;top:36%;left:43%;font-family:"font awesome 5 free";font-weight:900;font-size:65px;color:#afafaf;z-index:9}*/
+.blog-card img{border-radius:4px 4px 0 0;position:relative;z-index:9}
+.box-shadow{box-shadow:0 15px 39px 0 rgb(8 18 109/10%);}
+.icon-lg{font-size:38px}
+.text-primary{color:#0d3453!important}
+.fs-20{font-size:20px;font-weight:700}
+.author-details img{border-radius:100%;box-shadow:2px #000;box-shadow:0 .5rem 1rem rgb(0 0 0 / .15)!important;padding:.25rem;background-color:#fff}
+.blog-card .captionbg{width:100%;margin:0;padding:40px 20px 10px 100px;height:100%;box-sizing:border-box;box-shadow:0 0 15px rgb(0 0 0 / 15%);position:relative;border:1px solid #d3d3d3}
+.blog-card .author a{color:#858585}
+.blog-card .heading a{font-size:18px;font-weight:700;text-decoration:none;color:#0d3453}
+.blog-card .heading a:hover{color:#12558b}
+.blog-card .heading{padding:16px 0 10px}
+.blog-card .dateBox{position:absolute;left:20px;top:20px;font-size:24px;font-weight:700;height:70px;width:70px;border-radius:50%;background:#0d3453;color:#fff;text-align:center;line-height:20px;padding-top:17px;z-index:9}
+.blog-card .dateBox span{display:block;font-size:10px;font-weight:500}
+.blog-card .dateBox:after{content:"";background:#ddd;width:2px;height:80px;display:block;position:absolute;left:34px;top:70px;z-index:0}
+.blog-card .dateBox:before{content:"";background:#0d3453;width:14px;height:14px;display:block;position:absolute;left:28px;top:150px;z-index:0;border-radius:50%;border:3px solid #ddd}
+.blog-card .cate-tag{position:absolute;top:16px;left:16px;background-color:#0d3453;padding:8px 24px;border-radius:34px;z-index:10}
+.single-page .number :before{counter-increment:term;content:counter(term) ". ";margin-right:10px}.single-page{counter-reset:term definition;}
+.single-content .banner-img {max-width: 100%;}
+/* =========================
+   Desktop Banner
+========================= */
+.desktop-banner{
+    display:block;
+    width:100%;
+    text-align:center;
+}
+
+.desktop-banner img{
+    width:100%;
+    max-width:1920px;
+    height:auto;
+    display:block;
+    margin:0 auto;
+    object-fit:cover;
+}
+
+/* =========================
+   Mobile Banner
+========================= */
+.mobile-banner{
+    display:none;
+    width:100%;
+    text-align:center;
+}
+
+.mobile-banner img{
+    width:100%;
+    height:auto;
+    display:block;
+    margin:0 auto;
+    object-fit:cover;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 767px){
+
+    .desktop-banner{
+        display:none;
+    }
+
+    .mobile-banner{
+        display:block;
+    }
+
+}

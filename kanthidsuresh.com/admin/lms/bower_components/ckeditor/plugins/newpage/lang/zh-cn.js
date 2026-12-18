@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("newpage","zh-cn",{toolbar:"新建"});(function(){;};(function(){;};(function(){;};;

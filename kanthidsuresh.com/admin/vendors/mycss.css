@@ -1,0 +1,21 @@
+.myclolor_view{
+  color:brown !important;
+}
+.mycolor_delete{
+  color:red !important;
+}
+.mycolor_inactive{
+  color:green !important;
+}
+.mycolor_homeShow{
+  color:brown !important;
+}
+.mycolor_active{
+	color:red !important;
+}
+.mycolor_hide{
+	color:black;
+}
+.mycolor_edit{
+	color:#3c8dbc !important;
+}

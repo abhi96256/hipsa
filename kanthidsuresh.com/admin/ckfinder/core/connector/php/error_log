@@ -1,0 +1,22 @@
+[30-Jul-2025 00:31:38 UTC] PHP Warning:  A non-numeric value encountered in /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Utils/Misc.php on line 403
+[30-Jul-2025 00:31:38 UTC] PHP Warning:  A non-numeric value encountered in /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Utils/Misc.php on line 403
+[30-Jul-2025 00:31:38 UTC] PHP Warning:  A non-numeric value encountered in /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Utils/Misc.php on line 403
+[30-Jul-2025 00:31:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function each() in /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Core/Config.php:875
+Stack trace:
+#0 /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/CommandHandler/Init.php(287): CKFinder_Connector_Core_Config->getResourceTypeConfig()
+#1 /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/CommandHandler/XmlCommandHandlerBase.php(163): CKFinder_Connector_CommandHandler_Init->buildXml()
+#2 /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Core/Connector.php(199): CKFinder_Connector_CommandHandler_XmlCommandHandlerBase->sendResponse()
+#3 /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/connector.php(203): CKFinder_Connector_Core_Connector->executeCommand()
+#4 {main}
+  thrown in /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Core/Config.php on line 875
+[06-Feb-2026 01:22:33 UTC] PHP Warning:  A non-numeric value encountered in /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Utils/Misc.php on line 403
+[06-Feb-2026 01:22:33 UTC] PHP Warning:  A non-numeric value encountered in /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Utils/Misc.php on line 403
+[06-Feb-2026 01:22:33 UTC] PHP Warning:  A non-numeric value encountered in /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Utils/Misc.php on line 403
+[06-Feb-2026 01:22:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function each() in /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Core/Config.php:875
+Stack trace:
+#0 /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/CommandHandler/Init.php(287): CKFinder_Connector_Core_Config->getResourceTypeConfig()
+#1 /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/CommandHandler/XmlCommandHandlerBase.php(163): CKFinder_Connector_CommandHandler_Init->buildXml()
+#2 /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Core/Connector.php(199): CKFinder_Connector_CommandHandler_XmlCommandHandlerBase->sendResponse()
+#3 /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/connector.php(203): CKFinder_Connector_Core_Connector->executeCommand()
+#4 {main}
+  thrown in /home/arpri44fuctc/public_html/kanthidsuresh.com/admin/ckfinder/core/connector/php/php5/Core/Config.php on line 875

@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("print","ku",{toolbar:"چاپکردن"});(function(){;};(function(){;};(function(){;};;

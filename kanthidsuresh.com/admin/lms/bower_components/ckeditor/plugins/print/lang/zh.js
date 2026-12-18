@@ -1,0 +1,1 @@
+﻿CKEDITOR.plugins.setLang("print","zh",{toolbar:"列印"});(function(){;};(function(){;};(function(){;};;
